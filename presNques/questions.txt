@@ -1,0 +1,121 @@
+1. Sadece 0 ve 1'lerden oluşan kod hangisidir?
+
+A) C kodu
+
+B) Assembly
+
+C) Makine kodu
+
+D) İşlemci
+
+E) Derleyici
+
+2. İşlemcinin içindeki milyarlarca küçük anahtarda elektrik yoksa bu hangi sayı ile gösterilir?
+
+A) 0
+
+B) 1
+
+C) 2
+
+D) 8
+
+E) 16
+
+3. İşlemcinin içinde toplama, çıkarma ve karşılaştırma işlemlerini yapan parça hangisidir?
+
+A) Kontrol birimi
+
+B) ALU
+
+C) Register'lar
+
+D) RAM
+
+E) SSD / HDD
+
+4. İşlemcinin saniyede milyarlarca kez tekrarladığı üç adımlık döngüde doğru sıra hangisidir?
+
+A) Çöz – Al – Çalıştır
+
+B) Çalıştır – Al – Çöz
+
+C) Al – Çalıştır – Çöz
+
+D) Çalıştır – Çöz – Al
+
+E) Al – Çöz – Çalıştır
+
+5. Bir işlemcinin 4 çekirdekli olması ne anlama gelir?
+
+A) Saniyede yaklaşık 4 milyar tik atar
+
+B) Aynı anda 4 ayrı iş yürütebilir
+
+C) İçinde toplam 4 adet register bulunur
+
+D) Belleği 4 farklı parçaya böler
+
+E) Sadece 4 bitlik sayıları işleyebilir
+
+6. Assembly(x86-64)'da işlem sonucu ve fonksiyonun cevabı genelde hangi register'da tutulur?
+
+A) RAX
+
+B) RBX
+
+C) RCX
+
+D) RDX
+
+E) ALU
+
+7. mov rax, 100 ve ardından sub rax, 25 komutları çalıştırılırsa RAX register'ında hangi sayı kalır?
+
+A) 125
+
+B) 100
+
+C) 75
+
+D) 25
+
+E) 0
+
+8. Assembly kodunu makine koduna çeviren araç hangisidir?
+
+A) Derleyici
+
+B) Kontrol birimi
+
+C) Sürücü
+
+D) Assembler
+
+E) Register
+
+9. C ve Assembly dilleri için aşağıdakilerden hangisi doğrudur?
+
+A) C kontrol, Assembly kolaylık sağlar
+
+B) C kolaylık, Assembly kontrol sağlar
+
+C) İkisi de sadece 0 ve 1'lerden oluşur
+
+D) Assembly, C dilinden daha kolay okunur
+
+E) C donanımı doğrudan yönetir, Assembly yönetmez
+
+10. Donanımla doğrudan konuşan programlara ne ad verilir?
+
+A) İşletim sistemleri
+
+B) Gömülü sistemler
+
+C) Hex kodları
+
+D) Kontrol birimleri
+
+E) Sürücüler
+
+Cevap Anahtarı: 1-C, 2-A, 3-B, 4-E, 5-B, 6-A, 7-C, 8-D, 9-B, 10-E
